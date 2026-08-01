@@ -1,23 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:E63946,50:8338EC,100:3A86FF&height=200&section=header&text=Sheharzad%20Salahuddin&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Front-End%20Developer%20%E2%80%A2%20Full-Stack%20%2B%20AI&descSize=20&descAlignY=58" width="100%" />
-
-<div align="center">
-
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1000&color=E63946&center=true&vCenter=true&width=700&lines=Front-End+Developer+%40+NETSOL+Technologies;Self-Taught+Full-Stack+%2B+AI+Engineer;15%2B+Projects+Shipped+%E2%80%A2+Several+Live+in+Production;React+%C2%B7+Vue+%C2%B7+Next.js+%C2%B7+Python+%C2%B7+LangChain" alt="Typing SVG" />
-
-<p>
-  🇵🇰 Lahore, Pakistan &nbsp;•&nbsp;
-  <a href="https://sheharzad-portfolio.vercel.app/" target="_blank"><b>Portfolio</b></a> &nbsp;•&nbsp;
-  <a href="https://sheharzad-portfolio.vercel.app/resume/Sheharzad-Resume.pdf" target="_blank"><b>Resume</b></a> &nbsp;•&nbsp;
-  <a href="https://www.linkedin.com/in/sheharzad-salahuddin-frontend-developer/" target="_blank"><b>LinkedIn</b></a> &nbsp;•&nbsp;
-  <a href="https://leetcode.com/u/sheharzad-developer/" target="_blank"><b>LeetCode</b></a>
-</p>
-
-<img src="https://img.shields.io/badge/At_NETSOL-since_2015-E63946?style=flat-square" />
-<img src="https://img.shields.io/badge/BCS-2026-8338EC?style=flat-square" />
-<img src="https://img.shields.io/badge/Projects_Built-15%2B-3A86FF?style=flat-square" />
-<img src="https://komarev.com/ghpvc/?username=sheharzad-developer&color=e63946&style=flat-square&label=Profile+Views" alt="Profile views" />
-
-</div>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:E63946,50:8338EC,100:3A86FF&height=200&section=header&text=Sheharzad%20Salahuddin&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Front-End%20Developer%20%E2%80%A2%20Full-Stack%20%2B%20AI%20%2B%20DevOps&descSize=20&descAlignY=58" width="100%" /> <div align="center"> <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1000&color=E63946&center=true&vCenter=true&width=700&lines=Front-End+Developer+%40+NETSOL+Technologies;Self-Taught+Full-Stack+%2B+AI+%2B+DevOps+Engineer;15%2B+Projects+Shipped+%E2%80%A2+Several+Live+in+Production;React+%C2%B7+Vue+%C2%B7+Next.js+%C2%B7+Kubernetes+%C2%B7+Python" alt="Typing SVG" /> <p> 🇵🇰 Lahore, Pakistan &nbsp;•&nbsp; <a href="https://sheharzad-portfolio.vercel.app/" target="_blank"><b>Portfolio</b></a> &nbsp;•&nbsp; <a href="https://sheharzad-portfolio.vercel.app/resume/Sheharzad-Resume.pdf" target="_blank"><b>Resume</b></a> &nbsp;•&nbsp; <a href="https://www.linkedin.com/in/sheharzad-salahuddin-frontend-developer/" target="_blank"><b>LinkedIn</b></a> &nbsp;•&nbsp; <a href="https://leetcode.com/u/sheharzad-developer/" target="_blank"><b>LeetCode</b></a> </p> <img src="https://img.shields.io/badge/At_NETSOL-since_2015-E63946?style=flat-square" /> <img src="https://img.shields.io/badge/BCS-2026-8338EC?style=flat-square" /> <img src="https://img.shields.io/badge/Projects_Built-15%2B-3A86FF?style=flat-square" /> <img src="https://komarev.com/ghpvc/?username=sheharzad-developer&color=e63946&style=flat-square&label=Profile+Views" alt="Profile views" /> </div>
 
 ---
 
