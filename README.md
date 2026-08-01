@@ -32,7 +32,7 @@ I'm a **Front-End Developer at NETSOL Technologies**, where I've worked since 20
 - ⚡ GitHub Actions CI/CD pipeline that cut deployment time **~20%**
 - 🎨 Ship responsive apps end-to-end, from Figma handoff through deployment
 
-**Beyond the day job**, I build with LLMs — Gemini, Groq, LangChain, and RAG pipelines — integrated into real products across AI, FinTech, and healthcare.
+**Beyond the day job**, I build with LLMs — Gemini, Groq, LangChain, and RAG pipelines — integrated into real products across AI, FinTech, and healthcare. I'm also going deep on **DevOps and Kubernetes** — hands-on cluster deployments, Helm packaging, and observability stacks.
 
 > *I believe great software should feel invisible — fast, intuitive, and reliable.*
 
@@ -111,6 +111,23 @@ Property-management platform unifying **maintenance requests, residents, and uni
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+### ☸️ Kubernetes Microservices Platform
+`DevOps / Cloud Infra · 2026`
+
+> **Kubernetes · Helm · Docker · Prometheus · Grafana**
+
+A full microservices stack (React · Node.js · PostgreSQL) deployed on Kubernetes with a **three-release Helm architecture** (infra / monitoring / app), **NGINX ingress with TLS**, and a full observability layer via `kube-prometheus-stack` (Prometheus + Grafana). Includes multi-environment values files and real-world debugging across cluster types, image tagging, and ServiceMonitor configuration.
+
+**[💻 Source Code](#)**
+
+</td>
+<td width="50%" valign="top">
+
+</td>
+</tr>
 </table>
 
 <details>
@@ -169,9 +186,16 @@ Property-management platform unifying **maintenance requests, residents, and uni
 ![Redis](https://img.shields.io/badge/Redis-FF4438?style=for-the-badge&logo=redis&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=for-the-badge&logo=firebase&logoColor=white)
 
-### DevOps & Collaboration
+### DevOps & Cloud
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Helm](https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=helm&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![NGINX](https://img.shields.io/badge/NGINX_Ingress-009639?style=for-the-badge&logo=nginx&logoColor=white)
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+
+### Tools & Collaboration
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 ![JIRA](https://img.shields.io/badge/JIRA-0052CC?style=for-the-badge&logo=jira&logoColor=white)
