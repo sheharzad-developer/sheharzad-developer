@@ -1,255 +1,234 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:E63946,50:8338EC,100:3A86FF&height=200&section=header&text=Sheharzad%20Salahuddin&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Front-End%20Developer%20%E2%80%A2%20Full-Stack%20%2B%20AI%20%2B%20DevOps&descSize=20&descAlignY=58" width="100%" /> <div align="center"> <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=E63946&center=true&vCenter=true&width=750&lines=Front-End+Developer+%40+NETSOL+Technologies;Self-Taught+Full-Stack+%2B+AI+%2B+DevOps+Eng;15%2B+Projects+%E2%80%A2+Several+Live+in+Production;React+%C2%B7+Vue+%C2%B7+Next.js+%C2%B7+Kubernetes+%C2%B7+Python" alt="Typing SVG" /> <p> 🇵🇰 Lahore, Pakistan &nbsp;•&nbsp; <a href="https://sheharzad-portfolio.vercel.app/" target="_blank"><b>Portfolio</b></a> &nbsp;•&nbsp; <a href="https://sheharzad-portfolio.vercel.app/resume/Sheharzad-Resume.pdf" target="_blank"><b>Resume</b></a> &nbsp;•&nbsp; <a href="https://www.linkedin.com/in/sheharzad-salahuddin-frontend-developer/" target="_blank"><b>LinkedIn</b></a> &nbsp;•&nbsp; <a href="https://leetcode.com/u/sheharzad-developer/" target="_blank"><b>LeetCode</b></a> </p> <img src="https://img.shields.io/badge/At_NETSOL-since_2015-E63946?style=flat-square" /> <img src="https://img.shields.io/badge/BCS-2026-8338EC?style=flat-square" /> <img src="https://img.shields.io/badge/Projects_Built-15%2B-3A86FF?style=flat-square" /> <img src="https://komarev.com/ghpvc/?username=sheharzad-developer&color=e63946&style=flat-square&label=Profile+Views" alt="Profile views" /> </div>
+<!-- ═══════════════════════════  EDITION 2027  ═══════════════════════════ -->
 
----
+<div align="center">
 
-## 🚀 About Me
+<a href="https://sheharzad-portfolio.vercel.app">
+  <img src="assets/hero.svg" width="100%" alt="Sheharzad Salahuddin. Frontend Developer, Full-Stack Engineer and AI Application Developer. Edition 2027." />
+</a>
 
-<img align="right" width="340" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif" alt="Coding animation" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=720&height=40&lines=Building+modern+web+apps+and+AI-powered+products;React+%C2%B7+Next.js+%C2%B7+Vue+%E2%86%92+FastAPI+%E2%86%92+LLMs+%2B+RAG;Frontend+%E2%86%92+Full-Stack+%E2%86%92+AI+application+engineering;Edition+2027%3A+real+data%2C+honest+AI%2C+shipped+products" alt="Typing animation: Building modern web apps and AI-powered products. React, Next.js and Vue, then FastAPI, then LLMs and RAG. Frontend to full-stack to AI application engineering. Edition 2027: real data, honest AI, shipped products." />
 
-I'm a **Front-End Developer at NETSOL Technologies**, where I've worked since 2015 — I joined through a disability-inclusion program as someone who is hard of hearing. I started in design and marketing, **taught myself to code**, and grew into a Software Engineer role building responsive apps with React, Vue, and Nuxt. I completed my Computer Science degree in 2026 while working full-time, and I've shipped **15+ personal projects** across full-stack and AI — several live in production.
+I build modern web applications and AI-powered products, from polished React and Vue
+interfaces to FastAPI backends, RAG pipelines and local LLMs, shipped with Docker and CI.
 
-**Selected impact at NETSOL:**
-- 📈 Vue.js features that increased user engagement **~20%** and conversions **~15%**
-- ⚡ GitHub Actions CI/CD pipeline that cut deployment time **~20%**
-- 🎨 Ship responsive apps end-to-end, from Figma handoff through deployment
+<a href="https://sheharzad-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-sheharzad--portfolio-22D3EE?style=flat-square&labelColor=0B0F19&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+<a href="https://github.com/sheharzad-developer"><img src="https://img.shields.io/badge/GitHub-sheharzad--developer-A78BFA?style=flat-square&labelColor=0B0F19&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://www.linkedin.com/in/sheharzad-salahuddin-frontend-developer/"><img src="https://img.shields.io/badge/LinkedIn-Sheharzad_Salahuddin-0A66C2?style=flat-square&labelColor=0B0F19" alt="LinkedIn" /></a>
 
-**Beyond the day job**, I build with LLMs — Gemini, Groq, LangChain, and RAG pipelines — integrated into real products across AI, FinTech, and healthcare. I'm also going deep on **DevOps and Kubernetes** — hands-on cluster deployments, Helm packaging, and observability stacks.
+</div>
 
-> *I believe great software should feel invisible — fast, intuitive, and reliable.*
+<img src="assets/divider.svg" width="100%" alt="" />
 
-<br clear="right"/>
+## 01 — Boot sequence
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
+<img src="assets/terminal.svg" width="100%" alt="Terminal introduction. whoami: Sheharzad Salahuddin, a frontend developer growing into full-stack and AI application engineering. Boot sequence for edition 2027: frontend (React, Next.js, Vue, Nuxt, TypeScript), full-stack (Node.js, Python, FastAPI, PostgreSQL) and AI (LLMs, RAG, LangChain, local models) are live; the platform layer (Docker, Kubernetes, Helm, GitHub Actions) is upgrading. Now: turning real data into honest, useful AI products." />
 
-## 💼 Featured Projects
+<img src="assets/divider.svg" width="100%" alt="" />
+
+## 02 — Featured projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🌿 AuraAI — AI Wellness Companion
-`AI / Healthcare · 2026 · 🟢 LIVE`
+<a href="https://github.com/sheharzad-developer/hearing-aid-assistant"><img src="assets/projects/hearing-assistant.webp" width="100%" alt="Hearing Assistant overview page: dataset records, model choice, cross-validation scores and a featured audiogram." /></a>
 
-<a href="https://ai-mental-health-chat-app.vercel.app/" target="_blank">
-<img src="https://sheharzad-portfolio.vercel.app/images/projects/AI-Mental-Health.png" alt="AuraAI screenshot" width="100%" />
-</a>
+### AI Hearing Assistant
+<img src="https://img.shields.io/badge/status-educational_prototype-A78BFA?style=flat-square&labelColor=0B0F19" alt="Status: educational prototype" />
 
-> **Next.js 16 · React 19 · TypeScript · Google Gemini**
+A transparent machine-learning pipeline on a public audiology dataset (CC BY 4.0) that estimates speech discrimination from age and pure-tone thresholds, with leakage checks and honest evaluation. A FastAPI + React app shows audiograms, model insights and PDF reports. Not a diagnostic or hearing-aid fitting tool.
 
-A mental-wellness chat app that feels calm and human — streaming AI replies that adapt to the moment, with auth, subscriptions, and conversation history.
+<sub><b>Python · scikit-learn · FastAPI · React · TypeScript</b></sub>
 
-**[🔗 Live Demo](https://ai-mental-health-chat-app.vercel.app/)**
+[Repository →](https://github.com/sheharzad-developer/hearing-aid-assistant)
 
 </td>
 <td width="50%" valign="top">
 
-### 🤖 AI Chatbot Platform
-`AI / Machine Learning · 2025`
+<a href="https://github.com/sheharzad-developer/lahore-smog-forecaster"><img src="assets/projects/lahore-smog-forecaster.webp" width="100%" alt="Lahore Air dashboard: freshness status for five sensors, latest PM2.5, 24-hour and 7-day averages, and the AI air quality forecast panel." /></a>
 
-<a href="https://github.com/sheharzad-developer/Chatbot_Internship" target="_blank">
-<img src="https://sheharzad-portfolio.vercel.app/images/projects/chatbot2025.png" alt="AI Chatbot Platform screenshot" width="100%" />
-</a>
+### Lahore Smog Forecaster
+<img src="https://img.shields.io/badge/status-experimental_forecast-FBBF24?style=flat-square&labelColor=0B0F19" alt="Status: experimental forecast" />
 
-> **FastAPI · Python · LangChain**
+Hourly PM2.5 from five OpenAQ sensors in PostgreSQL, a 24-hour forecast evaluated against a persistence baseline, and a smog assistant on a local LLM whose numbers are checked against the data. The 48 and 72-hour models didn't beat the baseline, so they're marked unavailable. About 270 automated tests.
 
-Multi-provider LLM platform with **document-based RAG, tool calling, and tenant isolation** — one clean architecture instead of scattered one-off integrations.
+<sub><b>React · TypeScript · FastAPI · PostgreSQL · scikit-learn · Ollama</b></sub>
 
-**[💻 Source Code](https://github.com/sheharzad-developer/Chatbot_Internship)**
+[Repository →](https://github.com/sheharzad-developer/lahore-smog-forecaster)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 🥇 Live Gold & Silver Prices
-`FinTech · 2026 · 🟢 LIVE`
+<a href="https://github.com/sheharzad-developer/ai-customer-support-chatbot"><img src="assets/projects/rag-support-assistant.svg" width="100%" alt="RAG pipeline diagram. Ingest: documents are chunked, embedded and stored in pgvector. Query: a question retrieves the top matching chunks, and an LLM streams a cited answer." /></a>
 
-<a href="https://www.thegoldprice.gold/" target="_blank">
-<img src="https://sheharzad-portfolio.vercel.app/images/projects/Gold-%26-Silver.png" alt="Gold and Silver prices platform screenshot" width="100%" />
-</a>
+### AI RAG Support Assistant
+<img src="https://img.shields.io/badge/status-self--hostable-22D3EE?style=flat-square&labelColor=0B0F19" alt="Status: self-hostable" />
 
-> **Next.js 16 · React 19 · TypeScript**
+Answers questions from company docs and PDFs, streaming replies with inline source citations and keeping conversation history. Includes JWT authentication and an admin dashboard for uploading documents. Runs with one `docker compose up`.
 
-Production platform serving **six Gulf and South-Asian markets** with live precious-metal prices, local currencies, **Arabic RTL support**, and server-side revalidation.
+<sub><b>Next.js · FastAPI · LangChain · OpenAI · pgvector · Docker</b></sub>
 
-**[🔗 thegoldprice.gold](https://www.thegoldprice.gold/)**
+[Repository →](https://github.com/sheharzad-developer/ai-customer-support-chatbot)
 
 </td>
 <td width="50%" valign="top">
 
-### 🏢 Eden Avenue Management
-`Full-Stack · 2025 · 🟢 LIVE`
+<a href="https://ai-mental-health-chat-app.vercel.app/"><img src="assets/projects/auraai.webp" width="100%" alt="AuraAi landing page: A calm space to share what you're feeling." /></a>
 
-<a href="https://edenavenue.vercel.app/" target="_blank">
-<img src="https://sheharzad-portfolio.vercel.app/images/projects/EdenAvenue.png" alt="Eden Avenue Management screenshot" width="100%" />
-</a>
+### AuraAi — AI Wellness Companion
+<img src="https://img.shields.io/badge/status-live-34D399?style=flat-square&labelColor=0B0F19" alt="Status: live" />
 
-> **Next.js (App Router) · TypeScript · Prisma**
+A calm, judgment-free AI companion with a safety-first prompt and crisis-language detection, support for Gemini, Claude and OpenAI, chat history in Supabase, and Stripe subscriptions. Not a substitute for professional care.
 
-Property-management platform unifying **maintenance requests, residents, and units** into one shared dashboard — replacing disconnected tools.
+<sub><b>Next.js 16 · React 19 · TypeScript · Supabase · Stripe</b></sub>
 
-**[🔗 Live](https://edenavenue.vercel.app/)** · **[💻 Code](https://github.com/sheharzad-developer/edenavenue)**
+[Live demo →](https://ai-mental-health-chat-app.vercel.app/) &nbsp;·&nbsp; [Repository →](https://github.com/sheharzad-developer/AI-Mental-Health-Chat-App)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### ☸️ Kubernetes Microservices Platform
-`DevOps / Cloud Infra · 2026`
+<a href="https://github.com/sheharzad-developer/kuberenetes-ingress"><img src="assets/projects/kubernetes-platform.svg" width="100%" alt="Kubernetes architecture diagram: an NGINX ingress routes traffic to a static frontend and a FastAPI backend, whose metrics flow to Prometheus and Grafana." /></a>
 
-> **Kubernetes · Helm · Docker · Prometheus · Grafana**
+### Kubernetes Ingress Platform
+<img src="https://img.shields.io/badge/status-cloud--native_lab-22D3EE?style=flat-square&labelColor=0B0F19" alt="Status: cloud-native lab" />
 
-A full microservices stack (React · Node.js · PostgreSQL) deployed on Kubernetes with a **three-release Helm architecture** (infra / monitoring / app), **NGINX ingress with TLS**, and a full observability layer via `kube-prometheus-stack` (Prometheus + Grafana). Includes multi-environment values files and real-world debugging across cluster types, image tagging, and ServiceMonitor configuration.
+A FastAPI backend and static frontend deployed to Kubernetes end to end: Docker images, NGINX Ingress routing, Helm packaging, autoscaling, Prometheus and Grafana monitoring, GitHub Actions CI and ArgoCD GitOps.
 
-**[💻 Source Code](#)**
+<sub><b>Kubernetes · Helm · Docker · NGINX · Prometheus · Grafana · ArgoCD</b></sub>
+
+[Repository →](https://github.com/sheharzad-developer/kuberenetes-ingress)
 
 </td>
 <td width="50%" valign="top">
+
+<a href="https://github.com/sheharzad-developer/ai-hiring-dashboard"><img src="assets/projects/ai-hiring.svg" width="100%" alt="Hiring pipeline diagram: resume, AI score, recruiter approval, AI voice agent and interview booking, with a human approval gate at every step." /></a>
+
+### AI Hiring Automation
+<img src="https://img.shields.io/badge/status-MVP-FBBF24?style=flat-square&labelColor=0B0F19" alt="Status: MVP" />
+
+Scores resumes with explainable skill matches, lets shortlisted candidates talk to an AI voice agent to book interviews, and logs every decision. AI is advisory: a recruiter approves each step. Demo build without login.
+
+<sub><b>FastAPI · SQLite · Streamlit · ElevenLabs</b></sub>
+
+[Repository →](https://github.com/sheharzad-developer/ai-hiring-dashboard)
 
 </td>
 </tr>
 </table>
 
 <details>
-<summary><b>📁 More Case Files — click to expand</b></summary>
-<br>
+<summary><b>More builds</b></summary>
+<br/>
 
-| Project | Domain | Stack | Links |
+| Project | What it does | Stack | Links |
 |---|---|---|---|
-| 🚗 **RideShare — Mobility App** — real-time driver matching & live tracking | Real-Time Full-Stack · 2025 | React Native, FastAPI, PostGIS, Redis, WebSockets | *Available on request* |
-| 🗣️ **Bilingual AI Study Companion** — EN/UR tutor grounded in linguistics research | AI / Education · 2025 | React Native, Node.js, Claude API | *Available on request* |
-| 🍽️ **Daggys Cafe** — menu with live macro tracking | Full-Stack · 2025 | Next.js, TypeScript, Supabase | [Live](https://daggys-cafe.vercel.app/) · [Code](https://github.com/sheharzad-developer/daggys-cafe) |
-| 📄 **ChatSmart AI** — document Q&A that cites its sources | AI/ML · 2024 | Python, Streamlit, LangChain | [Code](https://github.com/sheharzad-developer/chatsmart-ai) |
-| 💰 **FinPay** — crypto wallet with live market data | FinTech · 2025 | React, React Router, Tailwind | [Live](https://fin-pay-crypto.vercel.app/) |
-| 🦷 **Dental Syndicate** — clinic booking with instant confirmation | Healthcare · 2025 | Flask, JavaScript, Glassmorphism CSS | [Live](https://dental-syndicate.vercel.app/) · [Code](https://github.com/sheharzad-developer/dental-syndicate) |
-| 🏠 **Apartment Design Tool** — 3D layouts in the browser | Design Tools · 2024 | React, Three.js, WebGL | [Live](https://apartment-planner-eta.vercel.app/) · [Code](https://github.com/sheharzad-developer/Apartment-Planner) |
-| 🏫 **LSLS School Management** — students, attendance & results | Full-Stack · 2025 | Next.js, TypeScript, Prisma | [Live](https://lslsmanagementsystemschool.netlify.app/) |
-| 🏦 **NETSOL Technologies — Web** — corporate site frontend | Corporate · 2024 | Nuxt.js, Vue, JavaScript | [Live](https://netsoltech.com/) |
-| 🏨 **Hotel Management & Tourism** — bookings, payments & tour guides | MERN · 2023 | MongoDB, Express, React, Node | [Code](https://github.com/sheharzad-developer/CodeNinja-Project) |
+| **Gold & Silver Rates** | Live gold and silver prices in USD and local currencies for Saudi Arabia, UAE, Qatar, Kuwait and Pakistan | Next.js · TypeScript · Tailwind | [Live](https://www.thegoldprice.gold/) · [Code](https://github.com/sheharzad-developer/Gold-Silver-Rates-Worldwide) |
+| **AI Study Companion** | Chat-first study app with short explanations, quiz prompts and study plans | Expo · Express · Groq | [Code](https://github.com/sheharzad-developer/AIStudyCompanion) |
+| **Local AI Chatbot** | Fully local chatbot with Ollama, SQLite history, document RAG and multi-tenant agents | FastAPI · Ollama · SQLite | [Code](https://github.com/sheharzad-developer/Chatbot_Internship) |
+| **TradeClear** | Trade-compliance copilot MVP: HS-code suggestions with reasoning and duty estimates (AI mocked in the demo) | Python · FastAPI · Streamlit | [Code](https://github.com/sheharzad-developer/tradeclear) |
+| **Eden Avenue** | Property management: admin panel, resident PWA and React Native app | Next.js · Prisma · React Native | [Live](https://edenavenue.vercel.app/) · [Code](https://github.com/sheharzad-developer/edenavenue) |
+| **AccessID** | Offline disability-certificate wallet with biometric unlock and accessibility modes | React Native · Expo · TypeScript | [Code](https://github.com/sheharzad-developer/AccessID) |
 
 </details>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
+<img src="assets/divider.svg" width="100%" alt="" />
 
-## 🛠️ Tech Stack
+## 03 — Tech stack
 
-### Frontend
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D)
-![Nuxt](https://img.shields.io/badge/Nuxt-00DC82?style=for-the-badge&logo=nuxt&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Three.js](https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white)
+<table>
+<tr>
+<td width="22%"><b>Frontend</b></td>
+<td><img src="https://skillicons.dev/icons?i=react,nextjs,vue,nuxtjs,ts,js,tailwind" alt="React, Next.js, Vue.js, Nuxt.js, TypeScript, JavaScript, Tailwind CSS" /></td>
+</tr>
+<tr>
+<td><b>Backend</b></td>
+<td><img src="https://skillicons.dev/icons?i=nodejs,py,fastapi,flask" alt="Node.js, Python, FastAPI, Flask" /> &nbsp;<sub><b>+ REST APIs</b></sub></td>
+</tr>
+<tr>
+<td><b>Databases</b></td>
+<td><img src="https://skillicons.dev/icons?i=postgres,mongodb,supabase" alt="PostgreSQL, MongoDB, Supabase" /></td>
+</tr>
+<tr>
+<td><b>AI Engineering</b></td>
+<td><img src="https://skillicons.dev/icons?i=sklearn" alt="scikit-learn" /> &nbsp;<sub><b>LLMs · RAG · LangChain · AI Agents · Machine Learning</b></sub></td>
+</tr>
+<tr>
+<td><b>DevOps & Tools</b></td>
+<td><img src="https://skillicons.dev/icons?i=docker,kubernetes,githubactions,vercel,git,linux" alt="Docker, Kubernetes, GitHub Actions, Vercel, Git, Linux" /></td>
+</tr>
+</table>
 
-### Backend
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white)
+<img src="assets/ai-stack.svg" width="100%" alt="AI engineering stack, from data to product: Machine Learning (scikit-learn, evaluation), RAG (retrieval and citations), LangChain (chains and tools), LLMs (Gemini, Claude, Ollama) and AI agents (tool use and workflows)." />
 
-### AI & LLMs
-![Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![OpenAI](https://img.shields.io/badge/LLM_APIs-412991?style=for-the-badge&logo=openai&logoColor=white)
-![Claude](https://img.shields.io/badge/Claude_API-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
-![RAG](https://img.shields.io/badge/RAG_Pipelines-E63946?style=for-the-badge)
-![Groq](https://img.shields.io/badge/Groq-F55036?style=for-the-badge)
+<img src="assets/divider.svg" width="100%" alt="" />
 
-### Databases & Data
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-FF4438?style=for-the-badge&logo=redis&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=for-the-badge&logo=firebase&logoColor=white)
+## 04 — Metrics dashboard
 
-### DevOps & Cloud
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Helm](https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=helm&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![NGINX](https://img.shields.io/badge/NGINX_Ingress-009639?style=for-the-badge&logo=nginx&logoColor=white)
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+<!-- Cards in profile/ are generated daily by .github/workflows/profile-metrics.yml.
+     If a generator fails, the last good file stays, so these never break. -->
 
-### Tools & Collaboration
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![JIRA](https://img.shields.io/badge/JIRA-0052CC?style=for-the-badge&logo=jira&logoColor=white)
-![Agile](https://img.shields.io/badge/Agile%2FScrum-6DB33F?style=for-the-badge)
+<table>
+<tr>
+<td width="50%"><img src="profile/stats.svg" width="100%" alt="GitHub overview: stars earned, commits in the last year, pull requests and repositories contributed to." /></td>
+<td width="50%"><img src="profile/top-langs.svg" width="100%" alt="Most used languages across public repositories." /></td>
+</tr>
+<tr>
+<td colspan="2" align="center">
+<a href="https://github.com/DenverCoder1/github-readme-streak-stats"><img src="https://streak-stats.demolab.com/?user=sheharzad-developer&background=0B0F19&border=1F2937&stroke=1F2937&ring=A78BFA&fire=F472B6&currStreakNum=E5E7EB&sideNums=22D3EE&currStreakLabel=A78BFA&sideLabels=CBD5E1&dates=64748B&border_radius=12" alt="Contribution streak: total contributions, current streak and longest streak." /></a>
+</td>
+</tr>
+</table>
 
----
+<img src="profile/activity-pulse.svg" width="100%" alt="Activity pulse: weekly public contributions over the last 12 months, with public repository count, active days and peak week." />
 
-## 📜 Certifications
+<img src="assets/divider.svg" width="100%" alt="" />
 
-- 🎓 **Namaste DSA** — NamasteDev.com · 2026
-- 🎓 **Namaste JavaScript** — NamasteDev.com · 2024
-- 🎓 **Python Programming Fundamentals** — Microsoft (via Coursera) · 2023
-- 🎓 **Front-End Web Development with React** — HKUST (via Coursera) · 2021
-- 🎓 **Server-side Development with NodeJS, Express & MongoDB** — HKUST (via Coursera) · 2021
-- 🎓 **Front-End Web UI Frameworks & Tools: Bootstrap 4** — HKUST (via Coursera) · 2021
+## 05 — Developer activity
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="profile/snake-light.svg" />
+  <img src="profile/snake-dark.svg" width="100%" alt="Animated contribution graph: a snake travels across the last year of contributions." />
+</picture>
 
-## 📊 GitHub Activity
+**Latest public activity**
 
-<div align="center">
-  <a href="https://github.com/sheharzad-developer">
-    <img src="https://ghchart.rshah.org/e63946/sheharzad-developer" alt="GitHub contribution graph" width="100%" />
-  </a>
-</div>
+<!--START_SECTION:activity-->
+<!--END_SECTION:activity-->
 
-<br>
+<img src="assets/divider.svg" width="100%" alt="" />
 
-<!-- <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=sheharzad-developer&show_icons=true&theme=radical&hide_border=true&rank_icon=github" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sheharzad-developer&layout=compact&theme=radical&hide_border=true&langs_count=8" alt="Top languages" />
-</div>
+## 2027 — Building Beyond Boundaries
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com/?user=sheharzad-developer&theme=radical&hide_border=true" alt="GitHub streak" />
-</div> -->
+I started on the frontend, where every detail is something a real person feels. I'm taking that habit into full-stack and AI engineering.
 
-<!-- 🐍 CONTRIBUTION SNAKE — uncomment AFTER adding snake.yml to .github/workflows/
-     and running it once from the Actions tab (it creates the 'output' branch this image needs):
+- **Build things people use.** Real products with real users, not demos that only work on stage.
+- **Keep AI honest.** Ground answers in real data, test models against simple baselines, and say so when one isn't good enough. In the smog forecaster, I chose not to ship the 48 and 72-hour models.
+- **Learn in the open.** Kubernetes labs, RAG pipelines and local LLMs, each one a public repo you can read.
+- **Take ideas all the way.** Design, build, deploy, monitor and improve.
 
-<div align="center">
-  <img src="https://raw.githubusercontent.com/sheharzad-developer/sheharzad-developer/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake" />
-</div>
--->
-
----
-
-## 🤝 Let's Build Something Amazing
+<br/>
 
 <div align="center">
 
-*Ready to turn your ideas into reality? Let's chat about your project!*
+<img src="assets/footer.svg" width="100%" alt="Building modern software and AI-powered products for the future. Edition 2027." />
 
-<br>
+<a href="https://sheharzad-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio_%E2%86%97-0B0F19?style=for-the-badge" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/sheharzad-salahuddin-frontend-developer/"><img src="https://img.shields.io/badge/LinkedIn_%E2%86%97-0B0F19?style=for-the-badge" alt="LinkedIn" /></a>
+<a href="mailto:sheharzad.salahuddin9000@outlook.com"><img src="https://img.shields.io/badge/Email_%E2%86%97-0B0F19?style=for-the-badge" alt="Email" /></a>
+<a href="https://leetcode.com/u/sheharzad-developer/"><img src="https://img.shields.io/badge/LeetCode_%E2%86%97-0B0F19?style=for-the-badge" alt="LeetCode" /></a>
+<a href="https://stackoverflow.com/users/7394383/sheharzad-salahuddin"><img src="https://img.shields.io/badge/Stack_Overflow_%E2%86%97-0B0F19?style=for-the-badge" alt="Stack Overflow" /></a>
+<a href="https://www.upwork.com/freelancers/~01264a0282005eca30"><img src="https://img.shields.io/badge/Upwork_%E2%86%97-0B0F19?style=for-the-badge" alt="Upwork" /></a>
+<a href="https://x.com/sheharzad_sala1"><img src="https://img.shields.io/badge/X_%E2%86%97-0B0F19?style=for-the-badge" alt="X (Twitter)" /></a>
 
-[![Email](https://img.shields.io/badge/Email-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white)](mailto:sheharzad.salahuddin9000@outlook.com)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/923160144176)
-[![Book a Call](https://img.shields.io/badge/Book_a_Coffee_Chat_☕-E63946?style=for-the-badge&logo=calendly&logoColor=white)](https://calendly.com/sheharzad-salahuddin9000/new-meeting)
+<br/><br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-8338EC?style=for-the-badge&logo=googlechrome&logoColor=white)](https://sheharzad-portfolio.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sheharzad-salahuddin-frontend-developer/)
-[![Upwork](https://img.shields.io/badge/Upwork-6FDA44?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~01264a0282005eca30)
-[![Fiverr](https://img.shields.io/badge/Fiverr-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white)](https://www.fiverr.com/sellers/sheharzad_1/)
+<img src="https://komarev.com/ghpvc/?username=sheharzad-developer&style=flat-square&color=7C3AED&label=PROFILE+VIEWS" alt="Profile views counter" />
 
-[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/sheharzad_sala1)
-[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/channel/UCTYt7upl1YwBwdxGb8lmQwg)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/sheharzad-developer/)
-[![Stack Overflow](https://img.shields.io/badge/Stack_Overflow-F58025?style=for-the-badge&logo=stackoverflow&logoColor=white)](https://stackoverflow.com/users/7394383/sheharzad-salahuddin)
-
-<br>
-
-***"Building products today while learning the technologies shaping tomorrow."***
+<sub><code>edition 2027 · designed and built by Sheharzad · ideas → products</code></sub>
 
 </div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3A86FF,50:8338EC,100:E63946&height=120&section=footer" width="100%" />
