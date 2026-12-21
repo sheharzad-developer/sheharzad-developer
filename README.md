@@ -5,7 +5,7 @@
 <a href="https://sheharzad-portfolio.vercel.app">
   <img src="assets/hero.svg" width="100%" alt="Sheharzad Salahuddin. Frontend Developer, Full-Stack Engineer and AI Application Developer. Edition 2027." />
 </a>
-a
+
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=720&height=40&lines=Building+modern+web+apps+and+AI-powered+products;React+%C2%B7+Next.js+%C2%B7+Vue+%E2%86%92+FastAPI+%E2%86%92+LLMs+%2B+RAG;Frontend+%E2%86%92+Full-Stack+%E2%86%92+AI+application+engineering;Edition+2027%3A+real+data%2C+honest+AI%2C+shipped+products" alt="Typing animation: Building modern web apps and AI-powered products. React, Next.js and Vue, then FastAPI, then LLMs and RAG. Frontend to full-stack to AI application engineering. Edition 2027: real data, honest AI, shipped products." />
 
 I build modern web applications and AI-powered products, from polished React and Vue

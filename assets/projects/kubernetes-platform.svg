@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="800" viewBox="0 0 1280 800" role="img" aria-labelledby="t d">
+  <title id="t">Kubernetes Ingress Platform</title>
+  <desc id="d">Architecture diagram: a request enters an NGINX ingress, which routes / to a static frontend and /api to a FastAPI backend; the backend exposes metrics to Prometheus, visualised in Grafana. Tooling: Helm, autoscaling, GitHub Actions CI and ArgoCD GitOps.</desc>
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#1E293B" stroke-width="1" opacity=".5"/></pattern>
+    <radialGradient id="glow" cx=".85" cy=".1" r=".6"><stop offset="0" stop-color="#7C3AED" stop-opacity=".28"/><stop offset="1" stop-color="#7C3AED" stop-opacity="0"/></radialGradient>
+    <clipPath id="c"><rect width="1280" height="800" rx="24"/></clipPath>
+    <style>.flow { animation: flow 1.4s linear infinite; } @keyframes flow { to { stroke-dashoffset: -24; } } @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }</style>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="1280" height="800" fill="#080C18"/><rect width="1280" height="800" fill="url(#grid)"/><rect width="1280" height="800" fill="url(#glow)"/>
+    <text x="60" y="78" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="20" letter-spacing="3" fill="#64748B">DEVOPS // CLOUD-NATIVE LAB</text>
+    <text x="60" y="130" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="44" font-weight="800" fill="#F1F5F9">Kubernetes Ingress Platform</text>
+    <path d="M290 385 H380" fill="none" stroke="#334155" stroke-width="2.5" stroke-dasharray="6 6" class="flow"/><path d="M640 385 C690 385 690 255 740 255" fill="none" stroke="#334155" stroke-width="2.5" stroke-dasharray="6 6" class="flow"/><path d="M640 385 C690 385 690 515 740 515" fill="none" stroke="#334155" stroke-width="2.5" stroke-dasharray="6 6" class="flow"/><path d="M1040 515 H1100" fill="none" stroke="#334155" stroke-width="2.5" stroke-dasharray="6 6" class="flow"/><path d="M1175 460 V310" fill="none" stroke="#334155" stroke-width="2.5" stroke-dasharray="6 6" class="flow"/>
+    <g><rect x="60" y="330" width="230" height="110" rx="14" fill="#0E1326" stroke="#24304A"/>
+    <rect x="60" y="330" width="4" height="110" rx="2" fill="#94A3B8"/>
+    <text x="82" y="381" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#E2E8F0">Request</text>
+    <text x="82" y="411" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="17" fill="#64748B">https / host</text></g><g><rect x="380" y="330" width="260" height="110" rx="14" fill="#0E1326" stroke="#24304A"/>
+    <rect x="380" y="330" width="4" height="110" rx="2" fill="#22D3EE"/>
+    <text x="402" y="381" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#E2E8F0">Ingress</text>
+    <text x="402" y="411" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="17" fill="#64748B">nginx controller</text></g><g><rect x="740" y="200" width="300" height="110" rx="14" fill="#0E1326" stroke="#24304A"/>
+    <rect x="740" y="200" width="4" height="110" rx="2" fill="#22D3EE"/>
+    <text x="762" y="251" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#E2E8F0">frontend</text>
+    <text x="762" y="281" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="17" fill="#64748B">nginx · static  /</text></g><g><rect x="740" y="460" width="300" height="110" rx="14" fill="#0E1326" stroke="#24304A"/>
+    <rect x="740" y="460" width="4" height="110" rx="2" fill="#A78BFA"/>
+    <text x="762" y="511" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#E2E8F0">backend</text>
+    <text x="762" y="541" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="17" fill="#64748B">FastAPI  /api</text></g><g><rect x="1100" y="460" width="150" height="110" rx="14" fill="#0E1326" stroke="#24304A"/>
+    <rect x="1100" y="460" width="4" height="110" rx="2" fill="#F472B6"/>
+    <text x="1122" y="511" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#E2E8F0">Prom</text>
+    <text x="1122" y="541" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="17" fill="#64748B">/metrics</text></g><g><rect x="1100" y="200" width="150" height="110" rx="14" fill="#0E1326" stroke="#24304A"/>
+    <rect x="1100" y="200" width="4" height="110" rx="2" fill="#F472B6"/>
+    <text x="1122" y="251" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#E2E8F0">Grafana</text>
+    <text x="1122" y="281" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="17" fill="#64748B">dashboards</text></g>
+    <circle r="6" fill="#22D3EE"><animateMotion dur="2.6s" repeatCount="indefinite" begin="0.00s" path="M290 385 H380"/></circle><circle r="6" fill="#22D3EE"><animateMotion dur="2.9s" repeatCount="indefinite" begin="0.35s" path="M640 385 C690 385 690 255 740 255"/></circle><circle r="6" fill="#22D3EE"><animateMotion dur="3.2s" repeatCount="indefinite" begin="0.70s" path="M640 385 C690 385 690 515 740 515"/></circle><circle r="6" fill="#22D3EE"><animateMotion dur="3.5s" repeatCount="indefinite" begin="1.05s" path="M1040 515 H1100"/></circle><circle r="6" fill="#22D3EE"><animateMotion dur="3.8s" repeatCount="indefinite" begin="1.40s" path="M1175 460 V310"/></circle>
+    <g><rect x="60" y="700" width="68" height="44" rx="22" fill="#0F172A" stroke="#1E3A5F"/><text x="94" y="728" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="17" fill="#94A3B8">Helm</text></g><g><rect x="142" y="700" width="185" height="44" rx="22" fill="#0F172A" stroke="#1E3A5F"/><text x="235" y="728" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="17" fill="#94A3B8">HPA autoscaling</text></g><g><rect x="341" y="700" width="280" height="44" rx="22" fill="#0F172A" stroke="#1E3A5F"/><text x="482" y="728" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="17" fill="#94A3B8">ConfigMap · Secret · PVC</text></g><g><rect x="636" y="700" width="206" height="44" rx="22" fill="#0F172A" stroke="#1E3A5F"/><text x="739" y="728" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="17" fill="#94A3B8">GitHub Actions CI</text></g><g><rect x="856" y="700" width="90" height="44" rx="22" fill="#0F172A" stroke="#1E3A5F"/><text x="901" y="728" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="17" fill="#94A3B8">ArgoCD</text></g>
+  </g>
+  <rect x="1" y="1" width="1278" height="798" rx="24" fill="none" stroke="#1E293B" stroke-width="2"/>
+</svg>

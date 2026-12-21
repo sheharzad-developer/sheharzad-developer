@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="800" viewBox="0 0 1280 800" role="img" aria-labelledby="t d">
+  <title id="t">AI Hiring Automation (MVP)</title>
+  <desc id="d">Pipeline diagram: a resume is scored with skills and evidence, a recruiter approves or rejects, shortlisted candidates talk to an ElevenLabs voice agent, and an interview is booked. A human approval gate covers every step.</desc>
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#1E293B" stroke-width="1" opacity=".5"/></pattern>
+    <radialGradient id="glow" cx=".85" cy=".1" r=".6"><stop offset="0" stop-color="#7C3AED" stop-opacity=".28"/><stop offset="1" stop-color="#7C3AED" stop-opacity="0"/></radialGradient>
+    <clipPath id="c"><rect width="1280" height="800" rx="24"/></clipPath>
+    <style>.flow { animation: flow 1.4s linear infinite; } @keyframes flow { to { stroke-dashoffset: -24; } } @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }</style>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="1280" height="800" fill="#080C18"/><rect width="1280" height="800" fill="url(#grid)"/><rect width="1280" height="800" fill="url(#glow)"/>
+    <text x="60" y="78" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="20" letter-spacing="3" fill="#64748B">AI // DECISION SUPPORT</text>
+    <text x="60" y="130" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="44" font-weight="800" fill="#F1F5F9">AI Hiring Automation (MVP)</text>
+    <path d="M310 310 H370" fill="none" stroke="#334155" stroke-width="2.5" stroke-dasharray="6 6" class="flow"/><path d="M640 310 H700" fill="none" stroke="#334155" stroke-width="2.5" stroke-dasharray="6 6" class="flow"/><path d="M840 370 C840 420 505 420 505 470" fill="none" stroke="#334155" stroke-width="2.5" stroke-dasharray="6 6" class="flow"/><path d="M640 530 H700" fill="none" stroke="#334155" stroke-width="2.5" stroke-dasharray="6 6" class="flow"/>
+    <g><rect x="60" y="250" width="250" height="120" rx="14" fill="#0E1326" stroke="#24304A"/>
+    <rect x="60" y="250" width="4" height="120" rx="2" fill="#94A3B8"/>
+    <text x="82" y="306" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#E2E8F0">Resume</text>
+    <text x="82" y="336" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="17" fill="#64748B">PDF · DOCX</text></g><g><rect x="370" y="250" width="270" height="120" rx="14" fill="#0E1326" stroke="#24304A"/>
+    <rect x="370" y="250" width="4" height="120" rx="2" fill="#22D3EE"/>
+    <text x="392" y="306" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#E2E8F0">AI score</text>
+    <text x="392" y="336" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="17" fill="#64748B">skills + evidence</text></g><g><rect x="700" y="250" width="280" height="120" rx="14" fill="#0E1326" stroke="#24304A"/>
+    <rect x="700" y="250" width="4" height="120" rx="2" fill="#34D399"/>
+    <text x="722" y="306" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#E2E8F0">Recruiter</text>
+    <text x="722" y="336" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="17" fill="#64748B">approve · reject</text></g><g><rect x="370" y="470" width="270" height="120" rx="14" fill="#0E1326" stroke="#24304A"/>
+    <rect x="370" y="470" width="4" height="120" rx="2" fill="#A78BFA"/>
+    <text x="392" y="526" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#E2E8F0">Voice agent</text>
+    <text x="392" y="556" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="17" fill="#64748B">ElevenLabs</text></g><g><rect x="700" y="470" width="280" height="120" rx="14" fill="#0E1326" stroke="#24304A"/>
+    <rect x="700" y="470" width="4" height="120" rx="2" fill="#22D3EE"/>
+    <text x="722" y="526" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#E2E8F0">Interview</text>
+    <text x="722" y="556" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="17" fill="#64748B">booked slot</text></g><g><rect x="1020" y="250" width="200" height="340" rx="14" fill="#0B1A14" stroke="#14532D"/>
+        <text x="1120" y="400" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="17" letter-spacing="2" fill="#34D399">HUMAN</text>
+        <text x="1120" y="428" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="17" letter-spacing="2" fill="#34D399">APPROVAL</text>
+        <text x="1120" y="456" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="17" letter-spacing="2" fill="#34D399">GATE</text></g>
+    <circle r="6" fill="#22D3EE"><animateMotion dur="2.6s" repeatCount="indefinite" begin="0.00s" path="M310 310 H370"/></circle><circle r="6" fill="#22D3EE"><animateMotion dur="2.9s" repeatCount="indefinite" begin="0.35s" path="M640 310 H700"/></circle><circle r="6" fill="#22D3EE"><animateMotion dur="3.2s" repeatCount="indefinite" begin="0.70s" path="M840 370 C840 420 505 420 505 470"/></circle><circle r="6" fill="#22D3EE"><animateMotion dur="3.5s" repeatCount="indefinite" begin="1.05s" path="M640 530 H700"/></circle>
+    <g><rect x="60" y="700" width="100" height="44" rx="22" fill="#0F172A" stroke="#1E3A5F"/><text x="110" y="728" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="17" fill="#94A3B8">FastAPI</text></g><g><rect x="174" y="700" width="90" height="44" rx="22" fill="#0F172A" stroke="#1E3A5F"/><text x="219" y="728" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="17" fill="#94A3B8">SQLite</text></g><g><rect x="278" y="700" width="121" height="44" rx="22" fill="#0F172A" stroke="#1E3A5F"/><text x="338" y="728" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="17" fill="#94A3B8">Streamlit</text></g><g><rect x="413" y="700" width="132" height="44" rx="22" fill="#0F172A" stroke="#1E3A5F"/><text x="479" y="728" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="17" fill="#94A3B8">ElevenLabs</text></g><g><rect x="559" y="700" width="121" height="44" rx="22" fill="#0F172A" stroke="#1E3A5F"/><text x="620" y="728" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="17" fill="#94A3B8">audit log</text></g>
+  </g>
+  <rect x="1" y="1" width="1278" height="798" rx="24" fill="none" stroke="#1E293B" stroke-width="2"/>
+</svg>

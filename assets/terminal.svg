@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="461" viewBox="0 0 1280 461" role="img" aria-labelledby="tt td">
+  <title id="tt">Terminal introduction</title>
+  <desc id="td">An animated terminal. whoami: Sheharzad Salahuddin, a frontend developer growing into full-stack and AI application engineering. Boot sequence for edition 2027: frontend, full-stack and AI services are live; the platform service (Docker, Kubernetes, Helm, GitHub Actions) is upgrading. now.txt: turning real data into honest, useful AI products.</desc>
+  <defs>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22D3EE"/><stop offset="1" stop-color="#A78BFA"/></linearGradient>
+    <clipPath id="frame"><rect width="1280" height="461" rx="16"/></clipPath>
+    <style>
+      .m { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; font-size: 17px; }
+      .blink { animation: blink 1.05s steps(1) infinite; }
+      @keyframes blink { 50% { opacity: 0; } }
+      .c { opacity: 0; }
+      @keyframes show { from { opacity: 0; } to { opacity: 1; } }
+      @keyframes hold { 0%,100% { opacity: 1; } }
+      @keyframes rise { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+      .l1{animation:show .01s linear 0.50s both}
+      .c1{animation:type1 0.33s steps(6) 0.75s both, hold 1.33s linear 0s}.k1{animation:hold 0.83s linear 0.50s}@keyframes type1{from{transform:translateX(0)}to{transform:translateX(61.5px)}}
+      .l2{animation:rise .45s ease 1.43s both}
+      .l3{animation:show .01s linear 1.88s both}
+      .c3{animation:type3 1.16s steps(21) 2.13s both, hold 3.54s linear 0s}.k3{animation:hold 1.66s linear 1.88s}@keyframes type3{from{transform:translateX(0)}to{transform:translateX(215.2px)}}
+      .l4{animation:rise .35s ease 3.63s both}
+      .l5{animation:rise .35s ease 3.95s both}
+      .l6{animation:rise .35s ease 4.27s both}
+      .l7{animation:rise .35s ease 4.59s both}
+      .l8{animation:show .01s linear 4.92s both}
+      .c8{animation:type8 0.60s steps(11) 5.17s both, hold 6.02s linear 0s}.k8{animation:hold 1.10s linear 4.92s}@keyframes type8{from{transform:translateX(0)}to{transform:translateX(112.8px)}}
+      .l9{animation:rise .45s ease 6.12s both}
+      .l10{animation:show .01s linear 6.57s both}
+      @media (prefers-reduced-motion: reduce) {
+        * { animation: none !important; }
+      }
+    </style>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1280" height="461" fill="#0A0E1A"/>
+    <rect width="1280" height="46" fill="#0F1426"/>
+    <rect y="45" width="1280" height="1" fill="#1E293B"/>
+    <circle cx="28" cy="23" r="6.5" fill="#F87171" opacity=".85"/>
+    <circle cx="50" cy="23" r="6.5" fill="#FBBF24" opacity=".85"/>
+    <circle cx="72" cy="23" r="6.5" fill="#34D399" opacity=".85"/>
+    <text class="m" x="640" y="28" fill="#64748B" font-size="14" text-anchor="middle" style="font-size:14px">sheharzad@2027: ~/profile</text>
+    <text class="m" x="1256" y="28" fill="#334155" text-anchor="end" style="font-size:13px">zsh · 2027</text>
+    <text class="m l1" x="44" y="108" xml:space="preserve"><tspan fill="#A78BFA">sheharzad</tspan><tspan fill="#475569">@</tspan><tspan fill="#22D3EE">2027</tspan><tspan fill="#475569"> ~ $ </tspan><tspan fill="#F1F5F9">whoami</tspan></text>
+    <g class="c c1"><rect x="237.8" y="89" width="900" height="27" fill="#0A0E1A"/><rect class="c k1" x="238.8" y="92" width="9" height="19" fill="#22D3EE" opacity=".85"/></g>
+    <text class="m l2" x="44" y="139" xml:space="preserve"><tspan fill="#E2E8F0">Sheharzad Salahuddin</tspan><tspan fill="#94A3B8"> — frontend developer growing into full-stack and AI application engineering</tspan></text>
+    <text class="m l3" x="44" y="184" xml:space="preserve"><tspan fill="#A78BFA">sheharzad</tspan><tspan fill="#475569">@</tspan><tspan fill="#22D3EE">2027</tspan><tspan fill="#475569"> ~ $ </tspan><tspan fill="#F1F5F9">./boot --edition 2027</tspan></text>
+    <g class="c c3"><rect x="237.8" y="165" width="900" height="27" fill="#0A0E1A"/><rect class="c k3" x="238.8" y="168" width="9" height="19" fill="#22D3EE" opacity=".85"/></g>
+    <text class="m l4" x="44" y="215" xml:space="preserve"><tspan fill="#475569">[</tspan><tspan fill="#34D399">   LIVE    </tspan><tspan fill="#475569">]</tspan><tspan fill="#CBD5E1">  frontend.service </tspan><tspan fill="#64748B">   React · Next.js · Vue · Nuxt · TypeScript</tspan></text>
+    <text class="m l5" x="44" y="246" xml:space="preserve"><tspan fill="#475569">[</tspan><tspan fill="#34D399">   LIVE    </tspan><tspan fill="#475569">]</tspan><tspan fill="#CBD5E1">  fullstack.service</tspan><tspan fill="#64748B">   Node.js · Python · FastAPI · PostgreSQL</tspan></text>
+    <text class="m l6" x="44" y="277" xml:space="preserve"><tspan fill="#475569">[</tspan><tspan fill="#34D399">   LIVE    </tspan><tspan fill="#475569">]</tspan><tspan fill="#CBD5E1">  ai.service       </tspan><tspan fill="#64748B">   LLMs · RAG · LangChain · local models (Ollama)</tspan></text>
+    <text class="m l7" x="44" y="308" xml:space="preserve"><tspan fill="#475569">[</tspan><tspan fill="#FBBF24"> UPGRADING </tspan><tspan fill="#475569">]</tspan><tspan fill="#CBD5E1">  platform.service </tspan><tspan fill="#64748B">   Docker · Kubernetes · Helm · GitHub Actions</tspan></text>
+    <text class="m l8" x="44" y="353" xml:space="preserve"><tspan fill="#A78BFA">sheharzad</tspan><tspan fill="#475569">@</tspan><tspan fill="#22D3EE">2027</tspan><tspan fill="#475569"> ~ $ </tspan><tspan fill="#F1F5F9">cat now.txt</tspan></text>
+    <g class="c c8"><rect x="237.8" y="334" width="900" height="27" fill="#0A0E1A"/><rect class="c k8" x="238.8" y="337" width="9" height="19" fill="#22D3EE" opacity=".85"/></g>
+    <text class="m l9" x="44" y="384" xml:space="preserve"><tspan fill="#22D3EE">→ </tspan><tspan fill="#E2E8F0">Turning real data into honest, useful AI products.</tspan></text>
+    <g class="l10"><text class="m" x="44" y="415" xml:space="preserve"><tspan fill="#A78BFA">sheharzad</tspan><tspan fill="#475569">@</tspan><tspan fill="#22D3EE">2027</tspan><tspan fill="#475569"> ~ $ </tspan></text><rect class="blink" x="238.8" y="399" width="9" height="19" fill="#22D3EE"/></g>
+    <rect y="458" width="1280" height="3" fill="url(#bar)" opacity=".55"/>
+  </g>
+  <rect x=".5" y=".5" width="1279" height="460" rx="16" fill="none" stroke="#1E293B"/>
+</svg>

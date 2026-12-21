@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="300" viewBox="0 0 1280 300" role="img" aria-labelledby="t d">
+  <title id="t">Building modern software and AI-powered products for the future</title>
+  <desc id="d">Closing banner with a glowing horizon grid and the tagline: building modern software and AI-powered products for the future. Edition 2027.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#070A12"/><stop offset="1" stop-color="#0B1022"/></linearGradient>
+    <radialGradient id="sun" cx=".5" cy=".57" r=".42"><stop offset="0" stop-color="#7C3AED" stop-opacity=".45"/><stop offset=".6" stop-color="#06B6D4" stop-opacity=".08"/><stop offset="1" stop-color="#06B6D4" stop-opacity="0"/></radialGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#fff" stop-opacity=".9"/></linearGradient>
+    <mask id="m"><rect y="170" width="1280" height="130" fill="url(#fade)"/></mask>
+    <linearGradient id="txt" x1="0" x2="1"><stop offset="0" stop-color="#E0F2FE"/><stop offset=".6" stop-color="#67E8F9"/><stop offset="1" stop-color="#C4B5FD"/></linearGradient>
+    <clipPath id="c"><rect width="1280" height="300" rx="20"/></clipPath>
+    <style>
+      .grid line { stroke: #22D3EE; stroke-width: 1; opacity: .35; }
+      .h { animation: h 4s linear infinite; transform-box: view-box; }
+      @keyframes h { 0% { transform: translateY(0); opacity: 0; } 15% { opacity: .5; } 100% { transform: translateY(130px); opacity: .2; } }
+      .glow { animation: g 4s ease-in-out infinite; }
+      @keyframes g { 0%,100% { opacity: .75; } 50% { opacity: 1; } }
+      @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+    </style>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="1280" height="300" fill="url(#bg)"/>
+    <rect class="glow" width="1280" height="300" fill="url(#sun)"/>
+    <g class="grid" mask="url(#m)"><line x1="-80" y1="170" x2="-3520" y2="300" /><line x1="10" y1="170" x2="-3000" y2="300" /><line x1="100" y1="170" x2="-2480" y2="300" /><line x1="190" y1="170" x2="-1960" y2="300" /><line x1="280" y1="170" x2="-1440" y2="300" /><line x1="370" y1="170" x2="-920" y2="300" /><line x1="460" y1="170" x2="-400" y2="300" /><line x1="550" y1="170" x2="120" y2="300" /><line x1="640" y1="170" x2="640" y2="300" /><line x1="730" y1="170" x2="1160" y2="300" /><line x1="820" y1="170" x2="1680" y2="300" /><line x1="910" y1="170" x2="2200" y2="300" /><line x1="1000" y1="170" x2="2720" y2="300" /><line x1="1090" y1="170" x2="3240" y2="300" /><line x1="1180" y1="170" x2="3760" y2="300" /><line x1="1270" y1="170" x2="4280" y2="300" /><line x1="1360" y1="170" x2="4800" y2="300" /><line class="h" style="animation-delay:0.0s" x1="0" y1="170" x2="1280" y2="170"/><line class="h" style="animation-delay:-0.8s" x1="0" y1="170" x2="1280" y2="170"/><line class="h" style="animation-delay:-1.6s" x1="0" y1="170" x2="1280" y2="170"/><line class="h" style="animation-delay:-2.4s" x1="0" y1="170" x2="1280" y2="170"/><line class="h" style="animation-delay:-3.2s" x1="0" y1="170" x2="1280" y2="170"/></g>
+    <line x1="0" y1="170" x2="1280" y2="170" stroke="#67E8F9" stroke-opacity=".55"/>
+    <text x="640" y="86" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="34" font-weight="700" fill="url(#txt)">Building modern software and AI-powered products for the future.</text>
+    <text x="640" y="128" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14" letter-spacing="4" fill="#64748B">SHEHARZAD SALAHUDDIN  ·  EDITION 2027  ·  SEE YOU IN THE NEXT COMMIT</text>
+  </g>
+  <rect x=".5" y=".5" width="1279" height="299" rx="20" fill="none" stroke="#1E293B"/>
+</svg>

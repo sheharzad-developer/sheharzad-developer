@@ -1,0 +1,27 @@
+# Writes your latest public PRs, issues and releases between the
+# START_SECTION:activity / END_SECTION:activity markers in README.md.
+name: Recent activity
+
+on:
+  schedule:
+    - cron: "43 */6 * * *" # every 6 hours
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: jamesgeorge007/github-activity-readme@master
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          MAX_LINES: 5
+          COMMIT_MSG: "chore(profile): update recent activity"

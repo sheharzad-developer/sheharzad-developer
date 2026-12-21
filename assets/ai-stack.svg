@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="190" viewBox="0 0 1280 190" role="img" aria-labelledby="t d">
+  <title id="t">AI engineering stack</title>
+  <desc id="d">Five connected modules: Machine Learning with scikit-learn and evaluation; RAG with retrieval and citations; LangChain chains and tools; LLMs including Gemini, Claude, OpenAI and Ollama; AI agents with tool use and workflows.</desc>
+  <defs><style>
+    .flow { animation: flow 1.2s linear infinite; }
+    .node { animation: node 2.4s ease-in-out infinite; }
+    @keyframes flow { to { stroke-dashoffset: -16; } }
+    @keyframes node { 0%,100% { opacity: 1; } 50% { opacity: .3; } }
+    @keyframes in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style></defs>
+  <rect width="1280" height="190" rx="16" fill="#080C18"/>
+  <rect x=".5" y=".5" width="1279" height="189" rx="16" fill="none" stroke="#1E293B"/>
+  <text x="40" y="34" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" letter-spacing="3" fill="#64748B">AI ENGINEERING <tspan fill="#334155">// FROM DATA TO PRODUCT</tspan></text>
+  <line x1="259.2" y1="98" x2="285.2" y2="98" stroke="#334155" stroke-width="2" stroke-dasharray="4 4" class="flow"/><line x1="504.4" y1="98" x2="530.4" y2="98" stroke="#334155" stroke-width="2" stroke-dasharray="4 4" class="flow"/><line x1="749.6" y1="98" x2="775.6" y2="98" stroke="#334155" stroke-width="2" stroke-dasharray="4 4" class="flow"/><line x1="994.8" y1="98" x2="1020.8" y2="98" stroke="#334155" stroke-width="2" stroke-dasharray="4 4" class="flow"/>
+  <g class="chip" style="animation-delay:0.00s">
+      <rect x="40.0" y="52" width="219.2" height="92" rx="14" fill="#0E1326" stroke="#1E293B"/>
+      <rect x="40.0" y="52" width="219.2" height="3" rx="1.5" fill="#22D3EE" opacity=".8"/>
+      <circle class="node" cx="62.0" cy="82" r="5" fill="#22D3EE" style="animation-delay:0.0s"/>
+      <text x="76.0" y="89" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#E2E8F0">Machine Learning</text>
+      <text x="62.0" y="124" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#64748B">scikit-learn · evaluation</text>
+    </g><g class="chip" style="animation-delay:0.18s">
+      <rect x="285.2" y="52" width="219.2" height="92" rx="14" fill="#0E1326" stroke="#1E293B"/>
+      <rect x="285.2" y="52" width="219.2" height="3" rx="1.5" fill="#A78BFA" opacity=".8"/>
+      <circle class="node" cx="307.2" cy="82" r="5" fill="#A78BFA" style="animation-delay:0.4s"/>
+      <text x="321.2" y="89" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#E2E8F0">RAG</text>
+      <text x="307.2" y="124" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#64748B">retrieval + citations</text>
+    </g><g class="chip" style="animation-delay:0.36s">
+      <rect x="530.4" y="52" width="219.2" height="92" rx="14" fill="#0E1326" stroke="#1E293B"/>
+      <rect x="530.4" y="52" width="219.2" height="3" rx="1.5" fill="#22D3EE" opacity=".8"/>
+      <circle class="node" cx="552.4" cy="82" r="5" fill="#22D3EE" style="animation-delay:0.8s"/>
+      <text x="566.4" y="89" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#E2E8F0">LangChain</text>
+      <text x="552.4" y="124" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#64748B">chains · tools</text>
+    </g><g class="chip" style="animation-delay:0.54s">
+      <rect x="775.6" y="52" width="219.2" height="92" rx="14" fill="#0E1326" stroke="#1E293B"/>
+      <rect x="775.6" y="52" width="219.2" height="3" rx="1.5" fill="#A78BFA" opacity=".8"/>
+      <circle class="node" cx="797.6" cy="82" r="5" fill="#A78BFA" style="animation-delay:1.2s"/>
+      <text x="811.6" y="89" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#E2E8F0">LLMs</text>
+      <text x="797.6" y="124" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#64748B">Gemini · Claude · Ollama</text>
+    </g><g class="chip" style="animation-delay:0.72s">
+      <rect x="1020.8" y="52" width="219.2" height="92" rx="14" fill="#0E1326" stroke="#1E293B"/>
+      <rect x="1020.8" y="52" width="219.2" height="3" rx="1.5" fill="#22D3EE" opacity=".8"/>
+      <circle class="node" cx="1042.8" cy="82" r="5" fill="#22D3EE" style="animation-delay:1.6s"/>
+      <text x="1056.8" y="89" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#E2E8F0">AI Agents</text>
+      <text x="1042.8" y="124" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#64748B">tool use · workflows</text>
+    </g>
+</svg>

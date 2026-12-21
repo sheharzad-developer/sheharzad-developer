@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="10" viewBox="0 0 1280 10" role="img" aria-label="Section divider">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#22D3EE" stop-opacity="0"/><stop offset=".5" stop-color="#22D3EE" stop-opacity=".9"/><stop offset="1" stop-color="#A78BFA" stop-opacity="0"/></linearGradient>
+    <style>.s { animation: s 6s ease-in-out infinite alternate; } @keyframes s { from { transform: translateX(-380px); } to { transform: translateX(380px); } } @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }</style>
+  </defs>
+  <rect x="0" y="4.5" width="1280" height="1" fill="#1E293B"/>
+  <rect class="s" x="340" y="4" width="600" height="2" rx="1" fill="url(#g)"/>
+</svg>

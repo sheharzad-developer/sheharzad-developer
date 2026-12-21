@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-labelledby="t d">
+  <title id="t">Sheharzad Salahuddin — Edition 2027</title>
+  <desc id="d">Banner with the name Sheharzad Salahuddin, the titles Frontend Developer, Full-Stack Engineer and AI Application Developer, and a 2027 edition emblem.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070A12"/>
+      <stop offset="1" stop-color="#0D1224"/>
+    </linearGradient>
+    <radialGradient id="glowV" cx="0.82" cy="0.18" r="0.55">
+      <stop offset="0" stop-color="#7C3AED" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#7C3AED" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowC" cx="0.12" cy="0.95" r="0.5">
+      <stop offset="0" stop-color="#06B6D4" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#06B6D4" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#E0F2FE"/>
+      <stop offset="0.55" stop-color="#67E8F9"/>
+      <stop offset="1" stop-color="#C4B5FD"/>
+    </linearGradient>
+    <linearGradient id="neon" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22D3EE"/>
+      <stop offset="1" stop-color="#A78BFA"/>
+    </linearGradient>
+    <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#22D3EE" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#1E293B" stroke-width="1" opacity="0.55"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1280" height="420" rx="20"/></clipPath>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="6"/>
+    </filter>
+    <style>
+      .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+      .sans { font-family: 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+      .sweep { animation: sweep 7s linear infinite; }
+      .pulse { animation: pulse 2.2s ease-in-out infinite; }
+      .draw { stroke-dasharray: 900; animation: draw 2.6s cubic-bezier(.6,.1,.2,1) .3s both; }
+      .fill { transform-box: fill-box; transform-origin: 0 0; animation: fill 2.4s cubic-bezier(.6,.1,.2,1) .6s both; }
+      .fadein { animation: fade 1s ease 2.9s both; }
+      .rise { animation: rise .9s ease both; }
+      .r1 { animation-delay: .1s; } .r2 { animation-delay: .35s; } .r3 { animation-delay: .6s; }
+      .flicker { animation: flicker 5s linear infinite; }
+      @keyframes sweep { from { transform: translateX(-420px); } to { transform: translateX(1280px); } }
+      @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: .25; } }
+      @keyframes draw { from { stroke-dashoffset: 900; } to { stroke-dashoffset: 0; } }
+      @keyframes fill { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+      @keyframes fade { from { opacity: 0; } to { opacity: 1; } }
+      @keyframes rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+      @keyframes flicker { 0%,92%,100% { opacity: .9; } 94% { opacity: .35; } 96% { opacity: .9; } 97% { opacity: .5; } }
+      @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+    </style>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1280" height="420" fill="url(#bg)"/>
+    <rect width="1280" height="420" fill="url(#grid)"/>
+    <rect width="1280" height="420" fill="url(#glowV)"/>
+    <rect width="1280" height="420" fill="url(#glowC)"/>
+    <rect class="sweep" x="0" y="0" width="420" height="420" fill="url(#sweep)"/>
+
+    <!-- top system bar -->
+    <g class="mono" font-size="13" letter-spacing="2">
+      <text x="56" y="49" fill="#64748B">SHEHARZAD.DEV</text>
+      <text x="196" y="49" fill="#334155">//</text>
+      <text x="226" y="49" fill="#94A3B8">DEVELOPER PROFILE</text>
+      <text x="1006" y="49" fill="#94A3B8" text-anchor="end">LAHORE, PK</text>
+      <circle class="pulse" cx="1146" cy="44" r="5" fill="#34D399"/>
+      <circle cx="1146" cy="44" r="10" fill="#34D399" opacity="0.18"/>
+      <text x="1162" y="49" fill="#34D399">ONLINE</text>
+    </g>
+    <line x1="56" y1="70" x2="1224" y2="70" stroke="#1E293B"/>
+
+    <!-- name + titles -->
+    <g class="sans">
+      <text class="rise r1" x="54" y="168" font-size="66" font-weight="800" fill="url(#name)" letter-spacing="-1">Sheharzad Salahuddin</text>
+      <text class="rise r2" x="58" y="218" font-size="22" fill="#CBD5E1">Frontend Developer <tspan fill="#475569">·</tspan> Full-Stack Engineer <tspan fill="#475569">·</tspan> AI Application Developer</text>
+    </g>
+    <g class="mono rise r3" font-size="15" fill="#64748B">
+      <text x="58" y="268"><tspan fill="#22D3EE">&gt;</tspan> building modern web apps and AI-powered products</text>
+    </g>
+
+    <!-- capability chips -->
+    <g class="mono" font-size="13" letter-spacing="1">
+      <g transform="translate(58 300)">
+        <rect width="108" height="32" rx="16" fill="#0F172A" stroke="#1E3A5F"/>
+        <text x="54" y="21" fill="#67E8F9" text-anchor="middle">FRONTEND</text>
+      </g>
+      <g transform="translate(176 300)">
+        <rect width="118" height="32" rx="16" fill="#0F172A" stroke="#1E3A5F"/>
+        <text x="59" y="21" fill="#67E8F9" text-anchor="middle">FULL-STACK</text>
+      </g>
+      <g transform="translate(304 300)">
+        <rect width="150" height="32" rx="16" fill="#140F2A" stroke="#3B2A6B"/>
+        <text x="75" y="21" fill="#C4B5FD" text-anchor="middle">AI ENGINEERING</text>
+      </g>
+      <g transform="translate(464 300)">
+        <rect width="94" height="32" rx="16" fill="#0F172A" stroke="#1E293B"/>
+        <text x="47" y="21" fill="#94A3B8" text-anchor="middle">DEVOPS</text>
+      </g>
+    </g>
+
+    <!-- 2027 emblem -->
+    <g transform="translate(884 96)">
+      <rect x="0" y="0" width="340" height="250" rx="18" fill="#0B1020" fill-opacity="0.75" stroke="#1E293B"/>
+      <text class="mono" x="24" y="36" font-size="12" letter-spacing="3" fill="#64748B">EDITION</text>
+      <text class="mono" x="316" y="36" font-size="12" letter-spacing="3" fill="#475569" text-anchor="end">v27.0</text>
+      <text x="170" y="158" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="112" font-weight="800" text-anchor="middle" fill="url(#neon)" opacity="0.18" filter="url(#soft)">2027</text>
+      <text class="draw" x="170" y="158" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="112" font-weight="800" text-anchor="middle" fill="none" stroke="url(#neon)" stroke-width="2">2027</text>
+      <text class="fadein" x="170" y="158" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="112" font-weight="800" text-anchor="middle" fill="url(#neon)" opacity="0.9">2027</text>
+      <!-- permanent "edition unlocked" progress bar -->
+      <rect x="24" y="190" width="292" height="6" rx="3" fill="#1E293B"/>
+      <rect class="fill" x="24" y="190" width="292" height="6" rx="3" fill="url(#neon)"/>
+      <g class="mono" font-size="12" letter-spacing="2">
+        <text x="24" y="224" fill="#64748B">LOADING 2027</text>
+        <text class="fadein" x="316" y="224" fill="#34D399" text-anchor="end">UNLOCKED · 100%</text>
+      </g>
+    </g>
+
+    <!-- bottom ticker -->
+    <line x1="56" y1="370" x2="1224" y2="370" stroke="#1E293B"/>
+    <g class="mono flicker" font-size="12" letter-spacing="2.5" fill="#475569">
+      <text x="56" y="396">REACT · NEXT.JS · VUE · TYPESCRIPT · FASTAPI · POSTGRESQL · LLMS · RAG · DOCKER · KUBERNETES</text>
+      <text x="1224" y="396" text-anchor="end" fill="#334155">EST. 2015</text>
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="1279" height="419" rx="20" fill="none" stroke="#1E293B"/>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="800" viewBox="0 0 1280 800" role="img" aria-labelledby="t d">
+  <title id="t">AI RAG Support Assistant</title>
+  <desc id="d">Pipeline diagram. Ingest: documents are chunked, embedded with OpenAI and stored in pgvector. Query: a question retrieves the top-k similar chunks, which an LLM uses with chat history to stream an answer with source citations.</desc>
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#1E293B" stroke-width="1" opacity=".5"/></pattern>
+    <radialGradient id="glow" cx=".85" cy=".1" r=".6"><stop offset="0" stop-color="#7C3AED" stop-opacity=".28"/><stop offset="1" stop-color="#7C3AED" stop-opacity="0"/></radialGradient>
+    <clipPath id="c"><rect width="1280" height="800" rx="24"/></clipPath>
+    <style>.flow { animation: flow 1.4s linear infinite; } @keyframes flow { to { stroke-dashoffset: -24; } } @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }</style>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="1280" height="800" fill="#080C18"/><rect width="1280" height="800" fill="url(#grid)"/><rect width="1280" height="800" fill="url(#glow)"/>
+    <text x="60" y="78" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="20" letter-spacing="3" fill="#64748B">AI // RETRIEVAL-AUGMENTED GENERATION</text>
+    <text x="60" y="130" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="44" font-weight="800" fill="#F1F5F9">AI RAG Support Assistant</text>
+    <path d="M290 295 H350" fill="none" stroke="#334155" stroke-width="2.5" stroke-dasharray="6 6" class="flow"/><path d="M570 295 H630" fill="none" stroke="#334155" stroke-width="2.5" stroke-dasharray="6 6" class="flow"/><path d="M860 295 H920" fill="none" stroke="#334155" stroke-width="2.5" stroke-dasharray="6 6" class="flow"/><path d="M290 525 H350" fill="none" stroke="#334155" stroke-width="2.5" stroke-dasharray="6 6" class="flow"/><path d="M1070 350 C1070 410 460 410 460 470" fill="none" stroke="#334155" stroke-width="2.5" stroke-dasharray="6 6" class="flow"/><path d="M570 525 H630" fill="none" stroke="#334155" stroke-width="2.5" stroke-dasharray="6 6" class="flow"/><path d="M860 525 H920" fill="none" stroke="#334155" stroke-width="2.5" stroke-dasharray="6 6" class="flow"/>
+    <text x="60" y="222" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="16" letter-spacing="3" fill="#475569">INGEST</text><g><rect x="60" y="240" width="230" height="110" rx="14" fill="#0E1326" stroke="#24304A"/>
+    <rect x="60" y="240" width="4" height="110" rx="2" fill="#94A3B8"/>
+    <text x="82" y="291" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#E2E8F0">Document</text>
+    <text x="82" y="321" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="17" fill="#64748B">PDF · docs · KB</text></g><g><rect x="350" y="240" width="220" height="110" rx="14" fill="#0E1326" stroke="#24304A"/>
+    <rect x="350" y="240" width="4" height="110" rx="2" fill="#22D3EE"/>
+    <text x="372" y="291" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#E2E8F0">Chunk</text>
+    <text x="372" y="321" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="17" fill="#64748B">split + clean</text></g><g><rect x="630" y="240" width="230" height="110" rx="14" fill="#0E1326" stroke="#24304A"/>
+    <rect x="630" y="240" width="4" height="110" rx="2" fill="#22D3EE"/>
+    <text x="652" y="291" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#E2E8F0">Embed</text>
+    <text x="652" y="321" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="17" fill="#64748B">OpenAI</text></g><g><rect x="920" y="240" width="300" height="110" rx="14" fill="#0E1326" stroke="#24304A"/>
+    <rect x="920" y="240" width="4" height="110" rx="2" fill="#A78BFA"/>
+    <text x="942" y="291" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#E2E8F0">pgvector</text>
+    <text x="942" y="321" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="17" fill="#64748B">PostgreSQL</text></g><text x="60" y="452" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="16" letter-spacing="3" fill="#475569">QUERY</text><g><rect x="60" y="470" width="230" height="110" rx="14" fill="#0E1326" stroke="#24304A"/>
+    <rect x="60" y="470" width="4" height="110" rx="2" fill="#94A3B8"/>
+    <text x="82" y="521" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#E2E8F0">Question</text>
+    <text x="82" y="551" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="17" fill="#64748B">chat UI · JWT</text></g><g><rect x="350" y="470" width="220" height="110" rx="14" fill="#0E1326" stroke="#24304A"/>
+    <rect x="350" y="470" width="4" height="110" rx="2" fill="#A78BFA"/>
+    <text x="372" y="521" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#E2E8F0">Retrieve</text>
+    <text x="372" y="551" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="17" fill="#64748B">top-k cosine</text></g><g><rect x="630" y="470" width="230" height="110" rx="14" fill="#0E1326" stroke="#24304A"/>
+    <rect x="630" y="470" width="4" height="110" rx="2" fill="#22D3EE"/>
+    <text x="652" y="521" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#E2E8F0">LLM</text>
+    <text x="652" y="551" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="17" fill="#64748B">chunks + history</text></g><g><rect x="920" y="470" width="300" height="110" rx="14" fill="#0E1326" stroke="#24304A"/>
+    <rect x="920" y="470" width="4" height="110" rx="2" fill="#34D399"/>
+    <text x="942" y="521" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#E2E8F0">Answer</text>
+    <text x="942" y="551" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="17" fill="#64748B">streamed + cited</text></g>
+    <circle r="6" fill="#22D3EE"><animateMotion dur="2.6s" repeatCount="indefinite" begin="0.00s" path="M290 295 H350"/></circle><circle r="6" fill="#22D3EE"><animateMotion dur="2.9s" repeatCount="indefinite" begin="0.35s" path="M570 295 H630"/></circle><circle r="6" fill="#22D3EE"><animateMotion dur="3.2s" repeatCount="indefinite" begin="0.70s" path="M860 295 H920"/></circle><circle r="6" fill="#22D3EE"><animateMotion dur="3.5s" repeatCount="indefinite" begin="1.05s" path="M290 525 H350"/></circle><circle r="6" fill="#22D3EE"><animateMotion dur="3.8s" repeatCount="indefinite" begin="1.40s" path="M1070 350 C1070 410 460 410 460 470"/></circle><circle r="6" fill="#22D3EE"><animateMotion dur="4.1s" repeatCount="indefinite" begin="1.75s" path="M570 525 H630"/></circle><circle r="6" fill="#22D3EE"><animateMotion dur="4.4s" repeatCount="indefinite" begin="2.10s" path="M860 525 H920"/></circle>
+    <g><rect x="60" y="700" width="100" height="44" rx="22" fill="#0F172A" stroke="#1E3A5F"/><text x="110" y="728" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="17" fill="#94A3B8">Next.js</text></g><g><rect x="174" y="700" width="100" height="44" rx="22" fill="#0F172A" stroke="#1E3A5F"/><text x="224" y="728" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="17" fill="#94A3B8">FastAPI</text></g><g><rect x="288" y="700" width="121" height="44" rx="22" fill="#0F172A" stroke="#1E3A5F"/><text x="349" y="728" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="17" fill="#94A3B8">LangChain</text></g><g><rect x="424" y="700" width="111" height="44" rx="22" fill="#0F172A" stroke="#1E3A5F"/><text x="479" y="728" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="17" fill="#94A3B8">pgvector</text></g><g><rect x="549" y="700" width="90" height="44" rx="22" fill="#0F172A" stroke="#1E3A5F"/><text x="593" y="728" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="17" fill="#94A3B8">Docker</text></g>
+  </g>
+  <rect x="1" y="1" width="1278" height="798" rx="24" fill="none" stroke="#1E293B" stroke-width="2"/>
+</svg>
