@@ -198,6 +198,11 @@ Scores resumes with explainable skill matches, lets shortlisted candidates talk 
 **Latest public activity**
 
 <!--START_SECTION:activity-->
+1. 💪 Opened PR [#2](https://github.com/sheharzad-developer/hearing-aid-assistant/pull/2) in [sheharzad-developer/hearing-aid-assistant](https://github.com/sheharzad-developer/hearing-aid-assistant)
+2. 🎉 Merged PR [#1](https://github.com/sheharzad-developer/hearing-aid-assistant/pull/1) in [sheharzad-developer/hearing-aid-assistant](https://github.com/sheharzad-developer/hearing-aid-assistant)
+3. 💪 Opened PR [#1](https://github.com/sheharzad-developer/hearing-aid-assistant/pull/1) in [sheharzad-developer/hearing-aid-assistant](https://github.com/sheharzad-developer/hearing-aid-assistant)
+4. 🎉 Merged PR [#11](https://github.com/sheharzad-developer/lahore-smog-forecaster/pull/11) in [sheharzad-developer/lahore-smog-forecaster](https://github.com/sheharzad-developer/lahore-smog-forecaster)
+5. ℹ️ Reopened PR [#11](https://github.com/sheharzad-developer/lahore-smog-forecaster/pull/11) in [sheharzad-developer/lahore-smog-forecaster](https://github.com/sheharzad-developer/lahore-smog-forecaster)
 <!--END_SECTION:activity-->
 
 <img src="assets/divider.svg" width="100%" alt="" />
