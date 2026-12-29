@@ -198,11 +198,11 @@ Scores resumes with explainable skill matches, lets shortlisted candidates talk 
 **Latest public activity**
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#2](https://github.com/sheharzad-developer/dental-2027/pull/2) in [sheharzad-developer/dental-2027](https://github.com/sheharzad-developer/dental-2027)
-2. 🎉 Merged PR [#1](https://github.com/sheharzad-developer/dental-2027/pull/1) in [sheharzad-developer/dental-2027](https://github.com/sheharzad-developer/dental-2027)
-3. 💪 Opened PR [#1](https://github.com/sheharzad-developer/dental-2027/pull/1) in [sheharzad-developer/dental-2027](https://github.com/sheharzad-developer/dental-2027)
-4. 💪 Opened PR [#2](https://github.com/sheharzad-developer/hearing-aid-assistant/pull/2) in [sheharzad-developer/hearing-aid-assistant](https://github.com/sheharzad-developer/hearing-aid-assistant)
-5. 🎉 Merged PR [#1](https://github.com/sheharzad-developer/hearing-aid-assistant/pull/1) in [sheharzad-developer/hearing-aid-assistant](https://github.com/sheharzad-developer/hearing-aid-assistant)
+1. 💪 Opened PR [#1](https://github.com/sheharzad-developer/doclens/pull/1) in [sheharzad-developer/doclens](https://github.com/sheharzad-developer/doclens)
+2. 💪 Opened PR [#2](https://github.com/sheharzad-developer/dental-2027/pull/2) in [sheharzad-developer/dental-2027](https://github.com/sheharzad-developer/dental-2027)
+3. 🎉 Merged PR [#1](https://github.com/sheharzad-developer/dental-2027/pull/1) in [sheharzad-developer/dental-2027](https://github.com/sheharzad-developer/dental-2027)
+4. 💪 Opened PR [#1](https://github.com/sheharzad-developer/dental-2027/pull/1) in [sheharzad-developer/dental-2027](https://github.com/sheharzad-developer/dental-2027)
+5. 💪 Opened PR [#2](https://github.com/sheharzad-developer/hearing-aid-assistant/pull/2) in [sheharzad-developer/hearing-aid-assistant](https://github.com/sheharzad-developer/hearing-aid-assistant)
 <!--END_SECTION:activity-->
 
 <img src="assets/divider.svg" width="100%" alt="" />
